@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* === Colors: Navy === */
+  --color-navy-50: #EDF4FC;
+  --color-navy-100: #D6E8F7;
+  --color-navy-300: #7EB0E8;
+  --color-navy-400: #4B86D4;
+  --color-navy-500: #2563B8;
+  --color-navy-600: #1E4D96;
+  --color-navy-700: #1A3F7A;
+  --color-navy-800: #112D5E;
+  --color-navy-900: #0D1F3C;
+  --color-navy-950: #0A1628;
+
+  /* === Colors: Gold === */
+  --color-gold-100: #FEF3C7;
+  --color-gold-300: #FCD34D;
+  --color-gold-400: #F59E0B;
+  --color-gold-500: #D97706;
+  --color-gold-600: #B45309;
+
+  /* === Semantic === */
+  --color-success: #059669;
+  --color-warning: #D97706;
+  --color-error: #DC2626;
+  --color-info: #2563B8;
+
+  /* === Fonts === */
+  --font-heading: var(--font-plus-jakarta-sans), sans-serif;
+  --font-body: var(--font-be-vietnam-pro), sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+
+  /* === Shadows === */
+  --shadow-navy: 0 4px 20px rgba(30, 77, 150, 0.35);
+  --shadow-gold: 0 4px 20px rgba(217, 119, 6, 0.30);
+}
+
+/* === Base styles === */
+body {
+  font-family: var(--font-body);
+  color: var(--color-slate-950);
+  background-color: var(--color-slate-50);
+}
+
+/* === Focus visible for accessibility === */
+*:focus-visible {
+  outline: 2px solid var(--color-navy-400);
+  outline-offset: 2px;
+}
+
+/* === Reduced motion === */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "nav": {
+    "services": "Dịch vụ",
+    "projects": "Dự án",
+    "blog": "Blog",
+    "pricing": "Bảng giá",
+    "contact": "Liên hệ",
+    "cta": "Nhận báo giá"
+  },
+  "hero": {
+    "eyebrow": "Full Stack Engineer · Việt Nam",
+    "title": "Giải pháp số toàn diện cho doanh nghiệp của bạn",
+    "description": "Chuyên thiết kế website, phát triển app mobile, Zalo Mini App và tư vấn số hóa doanh nghiệp. Đồng hành cùng bạn từ ý tưởng đến sản phẩm hoàn chỉnh.",
+    "cta_primary": "Xem dịch vụ",
+    "cta_accent": "Chat Zalo",
+    "stats": {
+      "projects": "50+ dự án",
+      "experience": "5+ năm",
+      "ontime": "100% đúng hẹn"
+    }
+  },
+  "services": {
+    "eyebrow": "Dịch vụ của tôi",
+    "title": "Giải pháp công nghệ phù hợp cho mọi nhu cầu",
+    "description": "Từ website đến ứng dụng di động, tôi cung cấp giải pháp toàn diện giúp doanh nghiệp bạn phát triển.",
+    "items": [
+      {
+        "title": "Thiết kế Website",
+        "description": "Website chuyên nghiệp, tối ưu SEO, tốc độ tải nhanh. Phù hợp cho doanh nghiệp, landing page và thương mại điện tử.",
+        "cta": "Xem chi tiết →"
+      },
+      {
+        "title": "App Mobile",
+        "description": "Ứng dụng di động đa nền tảng iOS & Android. Giao diện mượt mà, trải nghiệm người dùng tối ưu.",
+        "cta": "Xem chi tiết →"
+      },
+      {
+        "title": "Zalo Mini App",
+        "description": "Mini App trên nền tảng Zalo, tiếp cận hàng triệu người dùng. Tích hợp thanh toán và quản lý đơn hàng.",
+        "cta": "Xem chi tiết →"
+      },
+      {
+        "title": "Số hóa doanh nghiệp",
+        "description": "Tư vấn và triển khai chuyển đổi số toàn diện. Tự động hóa quy trình, tối ưu vận hành.",
+        "cta": "Xem chi tiết →"
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "Dự án tiêu biểu",
+    "title": "Những dự án tôi đã thực hiện",
+    "description": "Mỗi dự án là một câu chuyện về sự sáng tạo và giải pháp công nghệ phù hợp.",
+    "cta": "Xem tất cả dự án",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "Nền tảng thương mại điện tử với hệ thống quản lý đơn hàng, thanh toán trực tuyến và dashboard phân tích.",
+        "tags": ["Next.js", "Tailwind CSS", "Stripe"]
+      },
+      {
+        "title": "Zalo Mini App — F&B",
+        "description": "Mini App đặt món và giao hàng cho chuỗi nhà hàng, tích hợp Zalo Pay và quản lý đơn real-time.",
+        "tags": ["Zalo Mini App", "Node.js", "MongoDB"]
+      },
+      {
+        "title": "Healthcare Mobile App",
+        "description": "Ứng dụng đặt lịch khám bệnh, theo dõi sức khỏe và tư vấn trực tuyến cho phòng khám.",
+        "tags": ["React Native", "Firebase", "TypeScript"]
+      }
+    ]
+  },
+  "cta": {
+    "title": "Sẵn sàng bắt đầu dự án của bạn?",
+    "description": "Hãy liên hệ để tôi tư vấn giải pháp phù hợp nhất cho doanh nghiệp của bạn. Tư vấn miễn phí, không ràng buộc.",
+    "cta_primary": "Liên hệ ngay",
+    "cta_accent": "Chat Zalo"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Chia sẻ kiến thức & kinh nghiệm",
+    "description": "Những bài viết về công nghệ, phát triển phần mềm và chuyển đổi số cho doanh nghiệp.",
+    "read_more": "Đọc tiếp →",
+    "back": "← Quay lại blog"
+  },
+  "pricing": {
+    "eyebrow": "Bảng giá",
+    "title": "Bảng giá dịch vụ minh bạch",
+    "description": "Giá tham khảo cho từng loại dịch vụ. Liên hệ để nhận báo giá chi tiết theo yêu cầu cụ thể.",
+    "cta": "Liên hệ báo giá",
+    "popular": "Phổ biến",
+    "plans": [
+      {
+        "name": "Website cơ bản",
+        "price": "Từ 8 triệu",
+        "description": "Landing page hoặc website giới thiệu doanh nghiệp.",
+        "features": [
+          "Thiết kế responsive",
+          "Tối ưu SEO cơ bản",
+          "Tốc độ tải nhanh",
+          "SSL miễn phí",
+          "Hỗ trợ 3 tháng"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Website nâng cao",
+        "price": "Từ 18 triệu",
+        "description": "Website đa chức năng với CMS, blog và tích hợp API.",
+        "features": [
+          "Tất cả gói cơ bản",
+          "CMS quản lý nội dung",
+          "Blog tích hợp",
+          "Tích hợp API bên thứ 3",
+          "Đa ngôn ngữ",
+          "Hỗ trợ 6 tháng"
+        ],
+        "popular": true
+      },
+      {
+        "name": "App & Mini App",
+        "price": "Từ 30 triệu",
+        "description": "Ứng dụng mobile hoặc Zalo Mini App theo yêu cầu.",
+        "features": [
+          "iOS & Android hoặc Zalo",
+          "UI/UX thiết kế riêng",
+          "Tích hợp thanh toán",
+          "Push notification",
+          "Admin dashboard",
+          "Hỗ trợ 12 tháng"
+        ],
+        "popular": false
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Liên hệ",
+    "title": "Hãy bắt đầu dự án của bạn",
+    "description": "Điền form bên dưới hoặc liên hệ trực tiếp qua các kênh bên cạnh. Tôi sẽ phản hồi trong vòng 24 giờ.",
+    "form": {
+      "name": "Họ và tên",
+      "name_placeholder": "Nguyễn Văn A",
+      "email": "Email",
+      "email_placeholder": "email@example.com",
+      "phone": "Số điện thoại",
+      "phone_placeholder": "0912 345 678",
+      "service": "Dịch vụ quan tâm",
+      "service_placeholder": "Chọn dịch vụ",
+      "service_options": ["Thiết kế Website", "App Mobile", "Zalo Mini App", "Số hóa doanh nghiệp", "Khác"],
+      "message": "Nội dung",
+      "message_placeholder": "Mô tả ngắn về dự án hoặc yêu cầu của bạn...",
+      "submit": "Gửi yêu cầu",
+      "success": "Cảm ơn bạn! Tôi sẽ liên hệ lại trong vòng 24 giờ."
+    },
+    "info": {
+      "title": "Thông tin liên hệ",
+      "phone": "+84 123 456 789",
+      "email": "hello@yourdomain.vn",
+      "address": "TP. Hồ Chí Minh, Việt Nam",
+      "zalo": "Chat qua Zalo",
+      "hours": "Thời gian làm việc",
+      "hours_value": "T2 - T7: 8:00 - 18:00"
+    }
+  },
+  "portfolioPage": {
+    "eyebrow": "Dự án",
+    "title": "Dự án tôi đã thực hiện",
+    "description": "Mỗi dự án là một câu chuyện về sự sáng tạo, giải pháp công nghệ phù hợp và sự hài lòng của khách hàng.",
+    "all": "Tất cả",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "Nền tảng thương mại điện tử với hệ thống quản lý đơn hàng, thanh toán trực tuyến và dashboard phân tích doanh thu.",
+        "category": "Website",
+        "tags": ["Next.js", "Tailwind CSS", "Stripe", "PostgreSQL"]
+      },
+      {
+        "title": "Zalo Mini App — F&B",
+        "description": "Mini App đặt món và giao hàng cho chuỗi nhà hàng, tích hợp Zalo Pay và quản lý đơn real-time.",
+        "category": "Zalo Mini App",
+        "tags": ["Zalo Mini App", "Node.js", "MongoDB", "Socket.io"]
+      },
+      {
+        "title": "Healthcare Mobile App",
+        "description": "Ứng dụng đặt lịch khám bệnh, theo dõi sức khỏe và tư vấn trực tuyến cho phòng khám.",
+        "category": "Mobile",
+        "tags": ["React Native", "Firebase", "TypeScript"]
+      },
+      {
+        "title": "CRM cho doanh nghiệp vừa",
+        "description": "Hệ thống quản lý khách hàng, pipeline bán hàng và báo cáo tự động cho doanh nghiệp SME.",
+        "category": "Số hóa",
+        "tags": ["Next.js", "Prisma", "PostgreSQL", "Chart.js"]
+      },
+      {
+        "title": "Landing Page — Bất động sản",
+        "description": "Landing page giới thiệu dự án bất động sản cao cấp, tối ưu chuyển đổi và tốc độ tải trang.",
+        "category": "Website",
+        "tags": ["Next.js", "Tailwind CSS", "Framer Motion"]
+      },
+      {
+        "title": "Zalo OA Chatbot",
+        "description": "Chatbot tự động trả lời khách hàng trên Zalo OA, tích hợp AI và hệ thống ticket support.",
+        "category": "Zalo Mini App",
+        "tags": ["Zalo OA API", "Node.js", "OpenAI", "Redis"]
+      }
+    ]
+  },
+  "serviceDetail": {
+    "back": "← Quay lại dịch vụ",
+    "cta_title": "Bạn quan tâm đến dịch vụ này?",
+    "cta_description": "Liên hệ ngay để nhận tư vấn miễn phí và báo giá chi tiết.",
+    "cta_primary": "Liên hệ ngay",
+    "cta_accent": "Chat Zalo",
+    "features_title": "Tính năng nổi bật",
+    "thiet-ke-website": {
+      "title": "Thiết kế Website",
+      "description": "Website chuyên nghiệp, tối ưu SEO, tốc độ tải nhanh. Phù hợp cho doanh nghiệp, landing page và thương mại điện tử.",
+      "long_description": "Tôi thiết kế và phát triển website với công nghệ hiện đại nhất, đảm bảo tốc độ tải trang nhanh, chuẩn SEO và trải nghiệm người dùng tuyệt vời trên mọi thiết bị.",
+      "features": [
+        "Responsive trên mọi thiết bị",
+        "Tối ưu SEO on-page và Core Web Vitals",
+        "Tích hợp CMS quản lý nội dung",
+        "Tốc độ tải trang dưới 2 giây",
+        "SSL và bảo mật nâng cao",
+        "Hỗ trợ đa ngôn ngữ"
+      ]
+    },
+    "app-mobile": {
+      "title": "App Mobile",
+      "description": "Ứng dụng di động đa nền tảng iOS & Android. Giao diện mượt mà, trải nghiệm người dùng tối ưu.",
+      "long_description": "Phát triển ứng dụng di động đa nền tảng với React Native, đảm bảo hiệu suất native và trải nghiệm người dùng mượt mà trên cả iOS và Android.",
+      "features": [
+        "Đa nền tảng iOS & Android",
+        "Hiệu suất gần native",
+        "Push notification",
+        "Offline mode",
+        "Tích hợp API và thanh toán",
+        "Analytics và crash reporting"
+      ]
+    },
+    "zalo-mini-app": {
+      "title": "Zalo Mini App",
+      "description": "Mini App trên nền tảng Zalo, tiếp cận hàng triệu người dùng. Tích hợp thanh toán và quản lý đơn hàng.",
+      "long_description": "Xây dựng Mini App trên nền tảng Zalo với hơn 75 triệu người dùng. Tích hợp sẵn Zalo Pay, chia sẻ social và hệ thống thông báo.",
+      "features": [
+        "Tiếp cận 75+ triệu người dùng Zalo",
+        "Tích hợp Zalo Pay",
+        "Chia sẻ và viral trên Zalo",
+        "Quản lý đơn hàng real-time",
+        "Push notification qua Zalo OA",
+        "Không cần cài đặt app"
+      ]
+    },
+    "so-hoa-doanh-nghiep": {
+      "title": "Số hóa doanh nghiệp",
+      "description": "Tư vấn và triển khai chuyển đổi số toàn diện. Tự động hóa quy trình, tối ưu vận hành.",
+      "long_description": "Tư vấn chiến lược và triển khai chuyển đổi số toàn diện cho doanh nghiệp. Từ số hóa quy trình đến xây dựng hệ thống quản lý tập trung.",
+      "features": [
+        "Phân tích và tư vấn chiến lược số hóa",
+        "Tự động hóa quy trình nghiệp vụ",
+        "Hệ thống quản lý tập trung (ERP/CRM)",
+        "Tích hợp các nền tảng hiện có",
+        "Đào tạo và chuyển giao công nghệ",
+        "Hỗ trợ kỹ thuật dài hạn"
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "Giải pháp số toàn diện cho doanh nghiệp",
+    "services_title": "Dịch vụ",
+    "company_title": "Công ty",
+    "contact_title": "Liên hệ nhanh",
+    "copyright": "© 2024 Agency Name. All rights reserved.",
+    "built_with": "Built with Next.js"
+  }
+}

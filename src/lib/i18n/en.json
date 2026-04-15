@@ -1,0 +1,276 @@
+{
+  "nav": {
+    "services": "Services",
+    "projects": "Projects",
+    "blog": "Blog",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "cta": "Get a Quote"
+  },
+  "hero": {
+    "eyebrow": "Full Stack Engineer · Vietnam",
+    "title": "Complete digital solutions for your business",
+    "description": "Specializing in website design, mobile app development, Zalo Mini App and digital transformation consulting. From idea to finished product.",
+    "cta_primary": "View Services",
+    "cta_accent": "Chat on Zalo",
+    "stats": {
+      "projects": "50+ projects",
+      "experience": "5+ years",
+      "ontime": "100% on time"
+    }
+  },
+  "services": {
+    "eyebrow": "My Services",
+    "title": "Technology solutions for every need",
+    "description": "From websites to mobile apps, I provide comprehensive solutions to help your business grow.",
+    "items": [
+      {
+        "title": "Website Design",
+        "description": "Professional websites, SEO optimized, fast loading. Perfect for businesses, landing pages and e-commerce.",
+        "cta": "Learn more →"
+      },
+      {
+        "title": "Mobile App",
+        "description": "Cross-platform mobile applications for iOS & Android. Smooth interface, optimized user experience.",
+        "cta": "Learn more →"
+      },
+      {
+        "title": "Zalo Mini App",
+        "description": "Mini Apps on the Zalo platform, reaching millions of users. Integrated payments and order management.",
+        "cta": "Learn more →"
+      },
+      {
+        "title": "Digital Transformation",
+        "description": "Consulting and implementing comprehensive digital transformation. Process automation, operational optimization.",
+        "cta": "Learn more →"
+      }
+    ]
+  },
+  "portfolio": {
+    "eyebrow": "Featured Projects",
+    "title": "Projects I have delivered",
+    "description": "Each project is a story of creativity and the right technology solution.",
+    "cta": "View all projects",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "E-commerce platform with order management, online payments and analytics dashboard.",
+        "tags": ["Next.js", "Tailwind CSS", "Stripe"]
+      },
+      {
+        "title": "Zalo Mini App — F&B",
+        "description": "Food ordering and delivery Mini App for restaurant chains, integrated with Zalo Pay and real-time order management.",
+        "tags": ["Zalo Mini App", "Node.js", "MongoDB"]
+      },
+      {
+        "title": "Healthcare Mobile App",
+        "description": "Appointment booking, health tracking and online consultation app for clinics.",
+        "tags": ["React Native", "Firebase", "TypeScript"]
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ready to start your project?",
+    "description": "Get in touch for a free consultation. No strings attached, just the right solution for your business.",
+    "cta_primary": "Contact Now",
+    "cta_accent": "Chat on Zalo"
+  },
+  "blog": {
+    "eyebrow": "Blog",
+    "title": "Knowledge & experience sharing",
+    "description": "Articles about technology, software development and digital transformation for businesses.",
+    "read_more": "Read more →",
+    "back": "← Back to blog"
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Transparent service pricing",
+    "description": "Reference pricing for each service type. Contact for a detailed quote based on your specific requirements.",
+    "cta": "Get a Quote",
+    "popular": "Popular",
+    "plans": [
+      {
+        "name": "Basic Website",
+        "price": "From $350",
+        "description": "Landing page or business introduction website.",
+        "features": [
+          "Responsive design",
+          "Basic SEO optimization",
+          "Fast page load",
+          "Free SSL",
+          "3 months support"
+        ],
+        "popular": false
+      },
+      {
+        "name": "Advanced Website",
+        "price": "From $750",
+        "description": "Multi-feature website with CMS, blog and API integration.",
+        "features": [
+          "Everything in Basic",
+          "CMS content management",
+          "Integrated blog",
+          "Third-party API integration",
+          "Multi-language",
+          "6 months support"
+        ],
+        "popular": true
+      },
+      {
+        "name": "App & Mini App",
+        "price": "From $1,200",
+        "description": "Custom mobile app or Zalo Mini App.",
+        "features": [
+          "iOS & Android or Zalo",
+          "Custom UI/UX design",
+          "Payment integration",
+          "Push notifications",
+          "Admin dashboard",
+          "12 months support"
+        ],
+        "popular": false
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's start your project",
+    "description": "Fill out the form below or reach out directly through the channels on the side. I'll respond within 24 hours.",
+    "form": {
+      "name": "Full Name",
+      "name_placeholder": "John Doe",
+      "email": "Email",
+      "email_placeholder": "email@example.com",
+      "phone": "Phone Number",
+      "phone_placeholder": "+84 912 345 678",
+      "service": "Service of Interest",
+      "service_placeholder": "Select a service",
+      "service_options": ["Website Design", "Mobile App", "Zalo Mini App", "Digital Transformation", "Other"],
+      "message": "Message",
+      "message_placeholder": "Briefly describe your project or requirements...",
+      "submit": "Send Request",
+      "success": "Thank you! I'll get back to you within 24 hours."
+    },
+    "info": {
+      "title": "Contact Information",
+      "phone": "+84 123 456 789",
+      "email": "hello@yourdomain.vn",
+      "address": "Ho Chi Minh City, Vietnam",
+      "zalo": "Chat on Zalo",
+      "hours": "Working Hours",
+      "hours_value": "Mon - Sat: 8:00 AM - 6:00 PM"
+    }
+  },
+  "portfolioPage": {
+    "eyebrow": "Projects",
+    "title": "Projects I have delivered",
+    "description": "Each project is a story of creativity, the right technology solution and client satisfaction.",
+    "all": "All",
+    "items": [
+      {
+        "title": "E-Commerce Platform",
+        "description": "E-commerce platform with order management, online payments and revenue analytics dashboard.",
+        "category": "Website",
+        "tags": ["Next.js", "Tailwind CSS", "Stripe", "PostgreSQL"]
+      },
+      {
+        "title": "Zalo Mini App — F&B",
+        "description": "Food ordering and delivery Mini App for restaurant chains, integrated with Zalo Pay and real-time order management.",
+        "category": "Zalo Mini App",
+        "tags": ["Zalo Mini App", "Node.js", "MongoDB", "Socket.io"]
+      },
+      {
+        "title": "Healthcare Mobile App",
+        "description": "Appointment booking, health tracking and online consultation app for clinics.",
+        "category": "Mobile",
+        "tags": ["React Native", "Firebase", "TypeScript"]
+      },
+      {
+        "title": "CRM for SMEs",
+        "description": "Customer management system, sales pipeline and automated reporting for SME businesses.",
+        "category": "Digital",
+        "tags": ["Next.js", "Prisma", "PostgreSQL", "Chart.js"]
+      },
+      {
+        "title": "Landing Page — Real Estate",
+        "description": "Premium real estate project landing page, optimized for conversion and page speed.",
+        "category": "Website",
+        "tags": ["Next.js", "Tailwind CSS", "Framer Motion"]
+      },
+      {
+        "title": "Zalo OA Chatbot",
+        "description": "Automated customer response chatbot on Zalo OA, integrated with AI and ticket support system.",
+        "category": "Zalo Mini App",
+        "tags": ["Zalo OA API", "Node.js", "OpenAI", "Redis"]
+      }
+    ]
+  },
+  "serviceDetail": {
+    "back": "← Back to services",
+    "cta_title": "Interested in this service?",
+    "cta_description": "Get in touch for a free consultation and detailed quote.",
+    "cta_primary": "Contact Now",
+    "cta_accent": "Chat on Zalo",
+    "features_title": "Key Features",
+    "thiet-ke-website": {
+      "title": "Website Design",
+      "description": "Professional websites, SEO optimized, fast loading. Perfect for businesses, landing pages and e-commerce.",
+      "long_description": "I design and develop websites with the latest technology, ensuring fast page load, SEO compliance and excellent user experience across all devices.",
+      "features": [
+        "Responsive on all devices",
+        "On-page SEO and Core Web Vitals optimized",
+        "CMS integration for content management",
+        "Page load under 2 seconds",
+        "SSL and advanced security",
+        "Multi-language support"
+      ]
+    },
+    "app-mobile": {
+      "title": "Mobile App",
+      "description": "Cross-platform mobile applications for iOS & Android. Smooth interface, optimized user experience.",
+      "long_description": "Cross-platform mobile app development with React Native, ensuring native-like performance and smooth user experience on both iOS and Android.",
+      "features": [
+        "Cross-platform iOS & Android",
+        "Near-native performance",
+        "Push notifications",
+        "Offline mode",
+        "API and payment integration",
+        "Analytics and crash reporting"
+      ]
+    },
+    "zalo-mini-app": {
+      "title": "Zalo Mini App",
+      "description": "Mini Apps on the Zalo platform, reaching millions of users. Integrated payments and order management.",
+      "long_description": "Build Mini Apps on the Zalo platform with over 75 million users. Built-in Zalo Pay integration, social sharing and notification system.",
+      "features": [
+        "Reach 75+ million Zalo users",
+        "Zalo Pay integration",
+        "Social sharing on Zalo",
+        "Real-time order management",
+        "Push notifications via Zalo OA",
+        "No app installation required"
+      ]
+    },
+    "so-hoa-doanh-nghiep": {
+      "title": "Digital Transformation",
+      "description": "Consulting and implementing comprehensive digital transformation. Process automation, operational optimization.",
+      "long_description": "Strategic consulting and comprehensive digital transformation implementation for businesses. From process digitization to building centralized management systems.",
+      "features": [
+        "Digital strategy analysis and consulting",
+        "Business process automation",
+        "Centralized management systems (ERP/CRM)",
+        "Integration with existing platforms",
+        "Training and technology transfer",
+        "Long-term technical support"
+      ]
+    }
+  },
+  "footer": {
+    "tagline": "Complete digital solutions for businesses",
+    "services_title": "Services",
+    "company_title": "Company",
+    "contact_title": "Quick Contact",
+    "copyright": "© 2024 Agency Name. All rights reserved.",
+    "built_with": "Built with Next.js"
+  }
+}
